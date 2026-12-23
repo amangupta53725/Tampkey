@@ -12,5 +12,12 @@
     "password": "pass2",
     "expiresAt": "2025-11-30",
     "allowOffline": false
-  }
+  },
+    {
+    "id": "7723574da3088bcf",
+    "username": "user3",
+    "password": "pass472",
+    "expiresAt": "2025-11-30",
+    "allowOffline": false
+    }
 ]
