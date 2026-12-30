@@ -40,5 +40,12 @@
     "password": "Trader1223",
     "expiresAt": "2027-01-27",
     "allowOffline": false
-  }
+  },
+  {
+    "id": "1e70b5ba3d18a8a2",
+    "username": "user16",
+    "password": "Trader12323",
+    "expiresAt": "2027-01-01",
+    "allowOffline": false
+  },
 ]
